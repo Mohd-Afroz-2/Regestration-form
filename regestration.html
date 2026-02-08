@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regestration page</title>
+    <link rel="stylesheet" href="regestration.css">
+</head>
+<body>
+    <div class="regestration-card">
+        <h2>Create Account</h2>
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="email@example.com" onkeyup="validate()">
+        </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="text" id="phone" placeholder="1234567890" onkeyup="validate()">
+        </div>
+          <div class="form-group">
+            <label>Password</label>
+            <div class="input-wrapper">
+                <input type="password" id="password" onkeyup="validate()">
+                <span class="toggle-icon" onclick="toggleVisibility('password')"> eye</span>
+            </div>   
+        </div>
+          <div class="form-group">
+            <label>Confirm Password</label>
+            <div class="input-wrapper">
+                <input type="password" id="confirmPassword" onkeyup="validate()">
+                <span class="toggle-icon" onclick="toggleVisibility('password')"> eye</span>
+            </div>   
+        </div>
+        <div class="captcha-container">
+            <p>Security Check : <span id="question"></span> </p>
+            <input type="number" id="captchaInput" placeholder="enter your answer" onkeyup="validate()">
+
+        </div>
+            <button id="submitBtn">Register Now</button>
+
+        <script src="regestration.js"></script>
+        
+    </div>
+    
+</body>
+</html>
